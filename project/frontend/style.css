@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+}
+
+.chart-box {
+    width: 260px;
+    height: 260px;
+    margin: auto;
+}
+
+header {
+    background: #3498db;
+    color: #1e293b;
+    font-weight: 600;
+    text-align: center;
+    padding: 15px;
+    font-size: 24px;
+    top : 0;
+    position: sticky;
+}
+.header-size
+{
+    font-size: medium;
+}
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;   /* VERY IMPORTANT */
+}
+
+.card {
+    flex: 1;
+    min-width: 250px;   /* prevents overflow */
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center;
+}
+/* 
+.card:hover {
+    transform: translateY(-5px);
+} */
+
+
+.income { color: #2ecc71; }
+.expense { color: #e74c3c; }
+.balance { color: #3498db; }
+
+.section {
+    background: white;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    width : 100vw;
+}
+
+.add-form {
+    display: flex;
+    gap: 10px;
+}
+
+.add-form input, select {
+    padding: 10px;
+    flex: 1;
+}
+
+.add-form button {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #3498db;
+    color: white;
+}
+.bottom-sections {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap; /* important for responsiveness */
+}
+.add_button{
+    border-radius: 5px;
+}
+.bottom-sections .section {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Fix chart section layout */
+.chart-section {
+    display: flex;
+    flex-direction: column;   /* stack items vertically */
+}
+
+/* Make canvas behave properly */
+.chart-section canvas {
+    margin-top: 20px;
+    max-width: 100%;
+}
+
+/* Dark Mode */
+
+.dark-mode {
+    background: #121212;
+    color: #ffffff;
+}
+
+.dark-mode header {
+    background: #1e1e1e;
+}
+
+.dark-mode .card,
+.dark-mode .section {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark-mode table th {
+    background: #222;
+}
+
+.dark-mode table td {
+    border-bottom: 1px solid #333;
+}
+
+.dark-mode input,
+.dark-mode select {
+    background: #2a2a2a;
+    color: white;
+    border: 1px solid #444;
+}
+
+.dark-mode .add-form button {
+    background: #555;
+}
+
+.dark-mode .balance { color: #5dade2; }

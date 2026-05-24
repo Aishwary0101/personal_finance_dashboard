@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Finance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+
+        Personal Finance Dashboard :<button id="themeToggle">🌙</button>
+
+    </header>
+
+
+    <div class="container">
+        <div class="cards">
+            <div class="card">
+                <div class="card-header">
+                    <div class="icon-box income-bg">
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+                    <h3>Total Income</h3>
+                </div>
+                <p class="income amount" id="income">₹0</p>
+            </div>
+
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="icon-box expense-bg">
+                        <i class="fa-solid fa-money-bill-wave"></i>
+                    </div>
+                    <h3>Total Expenses</h3>
+                </div>
+                <p class="expense amount" id="expense">₹0</p>
+            </div>
+
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="icon-box balance-bg">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <h3>Balance</h3>
+                </div>
+                <p class="balance amount" id="balance">₹0</p>
+            </div>
+
+
+            <div class="section">
+                <h3>Add Transaction</h3>
+                <div class="add-form">
+                    <input type="text" id="title" placeholder="Title">
+                    <input type="number" id="amount" placeholder="Amount">
+                    <input type="date" id="date" placeholder="date">
+                    <select id="type">
+                        <option value="income">Income</option>
+                        <option value="expense">Expense</option>
+                    </select>
+                    <button class="add_button"onclick="addTransaction()">Add</button>
+                </div>
+            </div>
+            <div class="chart-box">
+                <canvas id="financeChart"></canvas>
+            </div>
+
+            <div class="section">
+                <h3>Recent Transactions</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Type</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody id="transactions"></tbody>
+                </table>
+            </div>
+
+            <div class="section">
+                <h3>Income vs Expense</h3>
+                <canvas id="financeChart"></canvas>
+            </div>
+
+        </div>
+
+        <script src="script.js"></script>
+    </div>
+</body>
+
+</html>
